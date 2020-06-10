@@ -1,4 +1,4 @@
 > ## Guides
-+ Getting Started
-+ Basic Use
-+ API Subscriptions
++ [Getting Started](https://github.com/retronixmc/retronix.py/wiki)
++ [Basic Use](https://github.com/retronixmc/retronix.py/wiki)
++ [API Subscriptions](https://github.com/retronixmc/retronix.py/wiki)
